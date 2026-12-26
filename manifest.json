@@ -1,0 +1,14 @@
+{
+  "name": "مكتبة الغندور",
+  "short_name": "مكتبة الغندور",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#ffffff",
+  "theme_color": "#92400e",
+  "icons": [
+    {"src": "og.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any"}
+  ]
+}
